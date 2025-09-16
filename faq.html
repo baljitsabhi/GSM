@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FAQ - GSMX</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: "#739bd0",
+            accent: "#EF4C36",
+          }
+        }
+      }
+    }
+  </script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="bg-white text-gray-900">
+
+ <!-- Navbar -->
+<header class="bg-white sticky top-0 z-50 relative">
+  <div class="max-w-7xl mx-auto flex items-center justify-between px-6 py-4">
+    
+    <!-- Logo with smooth continuous bounce -->
+    <a href="#home" class="flex items-center space-x-3 bounce-smooth">
+      <img src="assets/images/logo.png" alt="MobileStore Logo" class="h-24 w-auto">
+    </a>
+
+    <!-- Centered Text -->
+    <div class="absolute left-1/2 transform -translate-x-1/2 text-center pointer-events-none">
+      <span class="text-3xl md:text-4xl font-extrabold text-gray-900 block">
+        GSM<span class="text-red-500">X</span>
+      </span>
+      <div class="text-lg md:text-xl text-gray-600 font-medium">
+        Mobile Repair & Accessories Center
+      </div>
+    </div>
+
+    <!-- Navigation Links on Right -->
+    <nav class="space-x-6 hidden md:flex">
+      <a href="index.html#home" class="hover:text-primary">Home</a>
+      <a href="index.html#products" class="hover:text-primary">Products</a>
+      <a href="index.html#repairs" class="hover:text-primary">Repairs</a>
+      <a href="index.html#contact-why" class="hover:text-primary">Contact</a>
+      <a href="faq.html" class="text-accent font-semibold">FAQ's</a>
+    </nav>
+
+    <!-- Hamburger Button -->
+    <button id="menuBtn" class="md:hidden text-2xl z-50 relative">
+      <i class="fa fa-bars"></i>
+    </button>
+  </div>
+
+   <!-- Mobile Menu (Hidden by default) -->
+   <div id="mobileMenu" class="hidden md:hidden bg-white shadow-lg absolute top-full right-0 w-3/4 p-6 space-y-4">
+    <a href="index.html#home" class="block hover:text-primary">Home</a>
+    <a href="index.html#products" class="block hover:text-primary">Products</a>
+    <a href="index.html#repairs" class="block hover:text-primary">Repairs</a>
+    <a href="index.html#contact-why" class="block hover:text-primary">Contact</a>
+    <a href="faq.html" class="block text-accent font-semibold">FAQ's</a>
+  </div>
+</header>
+
+
+<script>
+  const menuBtn = document.getElementById("menuBtn");
+  const mobileMenu = document.getElementById("mobileMenu");
+
+  menuBtn.addEventListener("click", () => {
+    mobileMenu.classList.toggle("hidden");
+  });
+
+  // Optional: close when clicking outside
+  document.addEventListener("click", (e) => {
+    if (!menuBtn.contains(e.target) && !mobileMenu.contains(e.target)) {
+      mobileMenu.classList.add("hidden");
+    }
+  });
+</script>
+
+
+
+  <!-- FAQ Section -->
+  <section class="py-16">
+    <div class="max-w-5xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center text-accent mb-12">Frequently Asked Questions</h2>
+      
+      <div class="bg-white rounded-2xl shadow-lg divide-y divide-gray-200">
+
+        <details class="group p-6">
+          <summary class="flex justify-between items-center cursor-pointer font-semibold text-accent text-lg">
+            Why should I send my phone to Mobile Repair Centre?
+            <span class="ml-2 transition-transform duration-300 group-open:rotate-180">
+              <i class="fa-solid fa-chevron-down"></i>
+            </span>
+          </summary>
+          <p class="mt-3 text-gray-600">
+            We are a professional mobile phone repair centre with over 10 years of experience in electronic devices and mobile phones. Your phone will be professionally handled by our experienced technicians.
+          </p>
+        </details>
+
+        <details class="group p-6">
+          <summary class="flex justify-between items-center cursor-pointer font-semibold text-accent text-lg">
+            How will I live without my mobile phone while it's being repaired?
+            <span class="ml-2 transition-transform duration-300 group-open:rotate-180">
+              <i class="fa-solid fa-chevron-down"></i>
+            </span>
+          </summary>
+          <p class="mt-3 text-gray-600">
+            Most repairs are completed on the spot. In rare cases with complex problems, repair may take longer. If available, we may provide a loan phone.
+          </p>
+        </details>
+
+        <details class="group p-6">
+          <summary class="flex justify-between items-center cursor-pointer font-semibold text-accent text-lg">
+            What is the procedure for sending my phone for repair?
+            <span class="ml-2 transition-transform duration-300 group-open:rotate-180">
+              <i class="fa-solid fa-chevron-down"></i>
+            </span>
+          </summary>
+          <p class="mt-3 text-gray-600">
+            You can send your phone in person or by post. We will check the phone, provide a quote, and after your confirmation, we’ll give an estimated repair time (usually 1–2 days).
+          </p>
+        </details>
+
+        <details class="group p-6">
+          <summary class="flex justify-between items-center cursor-pointer font-semibold text-accent text-lg">
+            Will my warranty remain intact?
+            <span class="ml-2 transition-transform duration-300 group-open:rotate-180">
+              <i class="fa-solid fa-chevron-down"></i>
+            </span>
+          </summary>
+          <p class="mt-3 text-gray-600">
+            Manufacturer warranties may be voided by third-party repairs. However, we offer a 90-day limited warranty (excluding physical or liquid damage).
+          </p>
+        </details>
+
+        <details class="group p-6">
+          <summary class="flex justify-between items-center cursor-pointer font-semibold text-accent text-lg">
+            What quality of parts do you use?
+            <span class="ml-2 transition-transform duration-300 group-open:rotate-180">
+              <i class="fa-solid fa-chevron-down"></i>
+            </span>
+          </summary>
+          <p class="mt-3 text-gray-600">
+            We use 100% genuine parts when possible. If unavailable, we use high-quality OEM parts with factory-level standards.
+          </p>
+        </details>
+
+        <details class="group p-6">
+          <summary class="flex justify-between items-center cursor-pointer font-semibold text-accent text-lg">
+            Do I get any warranty on repairs?
+            <span class="ml-2 transition-transform duration-300 group-open:rotate-180">
+              <i class="fa-solid fa-chevron-down"></i>
+            </span>
+          </summary>
+          <p class="mt-3 text-gray-600">
+            Yes, a 90-day limited warranty is offered for repairs and parts, excluding physical or liquid damage. Example: If an LCD screen is cracked or damaged by water after replacement, it won’t be covered, but we offer 10% off the next repair.
+          </p>
+        </details>
+
+        <details class="group p-6">
+          <summary class="flex justify-between items-center cursor-pointer font-semibold text-accent text-lg">
+            Will I be charged if I don’t go ahead with a quoted repair?
+            <span class="ml-2 transition-transform duration-300 group-open:rotate-180">
+              <i class="fa-solid fa-chevron-down"></i>
+            </span>
+          </summary>
+          <p class="mt-3 text-gray-600">
+            No charge for quotes. If you decline repair, the phone is returned free of charge. For water-damaged phones, further damage may occur during evaluation.
+          </p>
+        </details>
+
+        <details class="group p-6">
+          <summary class="flex justify-between items-center cursor-pointer font-semibold text-accent text-lg">
+            How can I pay for my repairs?
+            <span class="ml-2 transition-transform duration-300 group-open:rotate-180">
+              <i class="fa-solid fa-chevron-down"></i>
+            </span>
+          </summary>
+          <p class="mt-3 text-gray-600">
+            We accept all major Australian credit/debit cards, online bank transfer, or PayPal.
+          </p>
+        </details>
+
+        <details class="group p-6">
+          <summary class="flex justify-between items-center cursor-pointer font-semibold text-accent text-lg">
+            Can you sell me a phone if mine can't be repaired?
+            <span class="ml-2 transition-transform duration-300 group-open:rotate-180">
+              <i class="fa-solid fa-chevron-down"></i>
+            </span>
+          </summary>
+          <p class="mt-3 text-gray-600">
+            Yes, we have both new and used phones for sale and can even recycle your old device for parts.
+          </p>
+        </details>
+
+        <details class="group p-6">
+          <summary class="flex justify-between items-center cursor-pointer font-semibold text-accent text-lg">
+            Why should I unlock my phone?
+            <span class="ml-2 transition-transform duration-300 group-open:rotate-180">
+              <i class="fa-solid fa-chevron-down"></i>
+            </span>
+          </summary>
+          <p class="mt-3 text-gray-600">
+            Unlocking allows you to use different network providers, both locally and internationally, without roaming charges.
+          </p>
+        </details>
+
+        <details class="group p-6">
+          <summary class="flex justify-between items-center cursor-pointer font-semibold text-accent text-lg">
+            Will unlocking damage my phone?
+            <span class="ml-2 transition-transform duration-300 group-open:rotate-180">
+              <i class="fa-solid fa-chevron-down"></i>
+            </span>
+          </summary>
+          <p class="mt-3 text-gray-600">
+            No, unlocking only allows a new SIM card from a different network. It does not affect functionality or cause damage.
+          </p>
+        </details>
+
+        <details class="group p-6">
+          <summary class="flex justify-between items-center cursor-pointer font-semibold text-accent text-lg">
+            How do I unlock my phone via Australia GSM X?
+            <span class="ml-2 transition-transform duration-300 group-open:rotate-180">
+              <i class="fa-solid fa-chevron-down"></i>
+            </span>
+          </summary>
+          <p class="mt-3 text-gray-600">
+            You can visit one of our stores or unlock it over the phone with your device details.
+          </p>
+        </details>
+
+        <details class="group p-6">
+          <summary class="flex justify-between items-center cursor-pointer font-semibold text-accent text-lg">
+            How much does it cost to unlock a phone?
+            <span class="ml-2 transition-transform duration-300 group-open:rotate-180">
+              <i class="fa-solid fa-chevron-down"></i>
+            </span>
+          </summary>
+          <p class="mt-3 text-gray-600">
+            Pricing varies by phone model and carrier. Please contact us or visit our store for a quote.
+          </p>
+        </details>
+
+      </div>
+    </div>
+  </section>
+
+  
+  <!-- Footer -->
+<footer class="bg-accent text-white py-12 mt-12 shadow-inner">
+  <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-start gap-8">
+
+    <!-- About -->
+    <div class="md:w-1/3 md:pr-8">
+      <h2 class="text-2xl font-bold mb-4">GSMX</h2>
+      <p class="mb-4">Providing the latest smartphones, accessories, and repair services with top-notch quality and service.</p>
+      <p>&copy; 2025 GSMX. All rights reserved.</p>
+    </div>
+
+    <!-- Contact Info -->
+    <div class="md:w-1/3 md:px-8">
+      <h3 class="text-xl font-bold mb-4">Get in Touch</h3>
+      <ul class="space-y-2">
+        <li><i class="fas fa-user mr-2"></i> Garry S.</li>
+        <li><i class="fas fa-envelope mr-2"></i> info@gsmx.com.au</li>
+        <li><i class="fas fa-phone mr-2"></i> +61 404850171</li>
+        <li>
+          <i class="fas fa-map-marker-alt mr-2"></i>
+          <a href="https://www.google.com/maps/dir//Near+Commonwealth+Bank,+Shop+3117%2F200+Rosamond+Rd,+Maribyrnong+VIC+3032/"
+             target="_blank" class="hover:underline">
+            Shop 3117 - Level 3 Highpoint Shopping Centre, 120 - 200 Rosamond Road, Maribyrnong 3032
+          </a>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Opening Hours -->
+    <div class="md:w-1/3 md:pl-8">
+      <h3 class="text-xl font-bold mb-4">Opening Hours</h3>
+      <ul class="space-y-2">
+        <li><i class="fas fa-clock mr-2"></i> Sunday: 10:00 AM – 5:00 PM</li>
+        <li><i class="fas fa-clock mr-2"></i> Monday: 9:00 AM – 6:00 PM</li>
+        <li><i class="fas fa-clock mr-2"></i> Tuesday: 9:00 AM – 6:00 PM</li>
+        <li><i class="fas fa-clock mr-2"></i> Wednesday: 9:00 AM – 6:00 PM</li>
+        <li><i class="fas fa-clock mr-2"></i> Thursday: 9:00 AM – 9:00 PM</li>
+        <li><i class="fas fa-clock mr-2"></i> Friday: 9:00 AM – 9:00 PM</li>
+        <li><i class="fas fa-clock mr-2"></i> Saturday: 9:00 AM – 6:00 PM</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Centered Developer Note -->
+  <div class="mt-6 text-center text-white/90 text-sm font-semibold">
+    Designed & Maintained by Baljit
+  </div>
+</footer>
+
+</body>
+</html>
